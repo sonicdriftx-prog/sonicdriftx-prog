@@ -1,70 +1,131 @@
-<!-- SONIC DRIFT X | PREMIUM ALL-RED PROFILE -->
+<!-- SONIC DRIFT X | FUTURISTIC RED CYBERPUNK AI DEVELOPER PROFILE -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5A0000,45:B00000,100:FF1A1A&text=SONIC%20DRIFT%20X&fontColor=FFFFFF&fontSize=56&fontAlignY=38&desc=AI%20%7C%20AUTOMATION%20%7C%20TELEGRAM%20BOTS&descAlignY=60&descSize=16" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:120000,25:650000,55:C00000,80:FF2020,100:3A0000&text=SONIC%20DRIFT%20X&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=AI%20DEVELOPER%20%7C%20AUTOMATION%20ENGINEER%20%7C%20BOT%20ARCHITECT&descAlignY=60&descSize=14&animation=fadeIn" />
 
-### 🔴 AI & AUTOMATION DEVELOPER
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=700&color=FF3030&center=true&vCenter=true&width=760&lines=BUILDING+INTELLIGENT+SYSTEMS;AUTOMATING+THE+IMPOSSIBLE;PYTHON+%7C+MONGODB+%7C+TELEGRAM+API;WELCOME+TO+MY+RED+ZONE" alt="Typing SVG" />
 
-**Building intelligent systems. Automating the impossible.**
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-SONICDRIFTX--PROG-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog)
-[![Python](https://img.shields.io/badge/PYTHON-8B0000?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Telegram](https://img.shields.io/badge/TELEGRAM_BOTS-8B0000?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.org/)
+<a href="https://github.com/sonicdriftx-prog"><img src="https://img.shields.io/badge/GITHUB-SONICDRIFTX--PROG-8B0000?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20AUTOMATION-B00000?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://komarev.com/ghpvc/?username=sonicdriftx-prog&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 🔴 ABOUT ME
+## <img src="https://img.shields.io/badge/01-ABOUT_ME-8B0000?style=flat-square" />
 
-I'm **SONIC DRIFT X** — an AI and automation enthusiast focused on building powerful Telegram bots, smart workflows, and practical software solutions.
+> **Building intelligent systems. Automating the impossible.**
 
-- 🔻 Developing Telegram bots and automation systems
-- 🔻 Exploring AI agents and intelligent applications
-- 🔻 Building with Python, MongoDB, APIs, and integrations
-- 🔻 Focused on performance, reliability, and premium user experiences
+I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful Telegram bots, intelligent workflows, and practical software systems.
 
-## 🔴 TECH ARSENAL
+- 🔴 Designing and developing Telegram bot ecosystems
+- 🔴 Building automation tools and backend integrations
+- 🔴 Exploring AI agents and intelligent applications
+- 🔴 Working with Python, MongoDB, APIs, and cloud deployments
+- 🔴 Focused on reliability, performance, and polished user experiences
+
+## <img src="https://img.shields.io/badge/02-TECH_ARSENAL-8B0000?style=flat-square" />
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/PYTHON-650000?style=for-the-badge&logo=python&logoColor=FF3333)
-![MongoDB](https://img.shields.io/badge/MONGODB-650000?style=for-the-badge&logo=mongodb&logoColor=FF3333)
-![GitHub](https://img.shields.io/badge/GITHUB-650000?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Telegram API](https://img.shields.io/badge/TELEGRAM_API-650000?style=for-the-badge&logo=telegram&logoColor=FF3333)
-![Git](https://img.shields.io/badge/GIT-650000?style=for-the-badge&logo=git&logoColor=FF3333)
+[![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FF3030)](https://www.python.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=FF3030)](https://www.mongodb.com/)
+[![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF3030)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FF3030)](https://github.com/)
+[![Telegram](https://img.shields.io/badge/Telegram_API-111111?style=for-the-badge&logo=telegram&logoColor=FF3030)](https://core.telegram.org/bots/api)
+[![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FF3030)](https://www.linux.org/)
 
 </div>
 
-## 🔴 PROJECTS
+## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-8B0000?style=flat-square" />
 
-| PROJECT | WHAT IT DOES |
+<div align="center">
+
+| PROJECT | SYSTEM OVERVIEW |
 |:--|:--|
-| 🤖 **AUTO APPROVAL BOT** | Telegram group and channel join-request automation |
-| 🔎 **AUTO FILTER BOT** | Automated file filtering and media search |
-| 📁 **FILE FORWARD BOT** | Telegram file forwarding and channel workflows |
-| 🎬 **MOVIE UPDATE BOT** | Movie and series updates with metadata and posters |
+| 🤖 **Auto Approval Bot** | Telegram group and channel join-request automation |
+| 🔎 **Auto Filter Bot** | Automated file filtering and media discovery |
+| 📁 **File Forward Bot** | Telegram file forwarding and channel workflows |
+| 🎬 **Movie Update Bot** | Movie and series updates with metadata and poster workflows |
 
-<div align="center">
-
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-B90000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog?tab=repositories)
+[![Browse Projects](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-BA0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog?tab=repositories)
 
 </div>
 
-## 🔴 CURRENT FOCUS
-
-- AI agents and intelligent assistant workflows
-- Advanced Telegram bot systems
-- Automation, APIs, and backend integrations
-- Scalable services and premium dashboards
-
-## 🔴 GITHUB PERFORMANCE
+## <img src="https://img.shields.io/badge/04-GITHUB_INTELLIGENCE-8B0000?style=flat-square" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sonicdriftx-prog&show_icons=true&hide_border=true&bg_color=190000&title_color=FF3030&icon_color=FF3030&text_color=FFE5E5" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonicdriftx-prog&layout=compact&hide_border=true&bg_color=190000&title_color=FF3030&text_color=FFE5E5" height="165" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=sonicdriftx-prog&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=120000&title_color=FF3030&icon_color=FF3030&text_color=FFE5E5&ring_color=FF2020" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonicdriftx-prog&layout=compact&langs_count=8&hide_border=true&bg_color=120000&title_color=FF3030&text_color=FFE5E5" />
+
+<br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=sonicdriftx-prog&theme=dark&hide_border=true&background=120000&ring=FF3030&fire=FF2020&currStreakLabel=FF3030&sideLabels=FF7777&dates=E6BABA" />
+
+<br/>
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=sonicdriftx-prog&bg_color=120000&color=FF7777&line=FF3030&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/05-GITHUB_TROPHIES-8B0000?style=flat-square" />
+
+<div align="center">
+
+<img width="96%" src="https://github-profile-trophy.vercel.app/?username=sonicdriftx-prog&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/06-CONTRIBUTION_SNAKE-8B0000?style=flat-square" />
+
+<div align="center">
+
+<img alt="Contribution Snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-dark.svg" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/07-CYBER_TERMINAL-8B0000?style=flat-square" />
+
+```bash
+┌──[ SONIC@DRIFT-X ]──[ ~/CORE ]
+│
+├─$ whoami
+│  SONIC DRIFT X
+│
+├─$ role
+│  AI & AUTOMATION DEVELOPER
+│
+├─$ primary_stack
+│  Python | MongoDB | Telegram API | Git
+│
+├─$ current_mission
+│  Intelligent bots • AI agents • Automation
+│
+└─$ status
+   [ ONLINE ] BUILDING THE NEXT SYSTEM...
+```
+
+## <img src="https://img.shields.io/badge/08-CURRENT_MISSION-8B0000?style=flat-square" />
+
+- [ ] Expand intelligent Telegram bot systems
+- [ ] Build practical AI-powered automation
+- [ ] Improve scalable backend architecture
+- [ ] Explore agentic workflows and integrations
+
+## <img src="https://img.shields.io/badge/09-CONNECT_WITH_ME-8B0000?style=flat-square" />
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Work-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog)
+[![Repositories](https://img.shields.io/badge/Projects-Explore_Repositories-B00000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog?tab=repositories)
+[![Telegram](https://img.shields.io/badge/Telegram-Bot_Platform-8B0000?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.org/)
+
+For project questions or collaboration, open a discussion or issue in a repository.
 
 </div>
 
@@ -72,9 +133,10 @@ I'm **SONIC DRIFT X** — an AI and automation enthusiast focused on building po
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:5A0000,50:B00000,100:FF1A1A&text=THINK%20%7C%20BUILD%20%7C%20AUTOMATE&fontColor=FFFFFF&fontSize=22" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:3A0000,45:B00000,100:120000&text=THINK%20%E2%80%A2%20BUILD%20%E2%80%A2%20AUTOMATE&fontColor=FFFFFF&fontSize=25&animation=fadeIn" />
 
-**SONIC DRIFT X**  
-<sub>PREMIUM RED EDITION · BUILT WITH PASSION</sub>
+**🔴 SONIC DRIFT X**
+
+<sub>FUTURISTIC RED CYBERPUNK · AI DEVELOPER BRANDING · BUILT WITH PASSION</sub>
 
 </div>
