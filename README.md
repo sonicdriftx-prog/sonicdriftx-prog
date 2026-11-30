@@ -41,21 +41,6 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 </div>
 
-## <img src="https://img.shields.io/badge/03-POPULAR_REPOSITORIES-8B0000?style=flat-square" />
-
-<div align="center">
-
-| PROJECT | SYSTEM OVERVIEW |
-|:--|:--|
-| 🤖 **Auto Approval Bot** | Telegram group and channel join-request automation |
-| 🔎 **Auto Filter Bot** | Automated file filtering and media discovery |
-| 📁 **File Forward Bot** | Telegram file forwarding and channel workflows |
-| 🎬 **Movie Update Bot** | Movie and series updates with metadata and poster workflows |
-
-[![Browse Projects](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-BA0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog?tab=repositories)
-
-</div>
-
 ## <img src="https://img.shields.io/badge/04-CONTRIBUTIONS_IN_THE_LAST_YEAR-8B0000?style=flat-square" />
 
 <div align="center">
@@ -81,23 +66,11 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 </div>
 
-## <img src="https://img.shields.io/badge/05-CONTRIBUTION_SNAKE-8B0000?style=flat-square" />
+## <img src="https://img.shields.io/badge/CONTRIBUTION_SNAKE_NEON_RED-8B0000?style=flat-square" />
 
 <div align="center">
 
-### 🔴 DARK RED — DEFAULT
-
-<img alt="Dark red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-### ❤️ LIGHT RED
-
-<img alt="Light red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake.svg" width="100%" />
-
-### ⚡ NEON RED
-
 <img alt="Neon red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-neon.svg" width="100%" />
-
-<sub>Three visual themes are generated automatically by GitHub Actions and published to the `output` branch. You can switch the displayed theme by keeping the image URL for the theme you prefer.</sub>
 
 </div>
 
@@ -134,7 +107,6 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Work-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog)
-[![Repositories](https://img.shields.io/badge/Projects-Explore_Repositories-B00000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonicdriftx-prog?tab=repositories)
 [![Telegram](https://img.shields.io/badge/Telegram-Bot_Platform-8B0000?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.org/)
 
 For project questions or collaboration, open a discussion or issue in a repository.
