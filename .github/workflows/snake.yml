@@ -16,16 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate contribution snake themes
+      - name: Generate neon red contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23B00020&color_dots=%23FCE8EC,%23F7B7C2,%23EF8798,%23D93652,%238B0015
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FF3030&color_dots=%23300008,%236B0012,%23A80020,%23E02038,%23FF667A
             dist/github-contribution-grid-snake-neon.svg?palette=github-dark&color_snake=%23FF1744&color_dots=%231A0005,%23400012,%23800024,%23D00035,%23FF1744
 
-      - name: Publish snake SVG themes
+      - name: Publish neon red snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
