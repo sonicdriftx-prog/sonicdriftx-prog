@@ -85,7 +85,19 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 <div align="center">
 
-<img alt="Contribution Snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-dark.svg" />
+### 🔴 DARK RED — DEFAULT
+
+<img alt="Dark red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+### ❤️ LIGHT RED
+
+<img alt="Light red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake.svg" width="100%" />
+
+### ⚡ NEON RED
+
+<img alt="Neon red contribution snake" src="https://raw.githubusercontent.com/sonicdriftx-prog/sonicdriftx-prog/output/github-contribution-grid-snake-neon.svg" width="100%" />
+
+<sub>Three visual themes are generated automatically by GitHub Actions and published to the `output` branch. You can switch the displayed theme by keeping the image URL for the theme you prefer.</sub>
 
 </div>
 
