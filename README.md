@@ -41,7 +41,7 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 </div>
 
-## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-8B0000?style=flat-square" />
+## <img src="https://img.shields.io/badge/03-POPULAR_REPOSITORIES-8B0000?style=flat-square" />
 
 <div align="center">
 
@@ -56,7 +56,7 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 </div>
 
-## <img src="https://img.shields.io/badge/04-GITHUB_INTELLIGENCE-8B0000?style=flat-square" />
+## <img src="https://img.shields.io/badge/04-CONTRIBUTIONS_IN_THE_LAST_YEAR-8B0000?style=flat-square" />
 
 <div align="center">
 
@@ -69,11 +69,11 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 <br/>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=sonicdriftx-prog&bg_color=120000&color=FF7777&line=FF3030&point=FFFFFF&area=true&hide_border=true" />
+## <img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-8B0000?style=flat-square" />\n\n<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=sonicdriftx-prog&bg_color=120000&color=FF7777&line=FF3030&point=FFFFFF&area=true&hide_border=true" alt="Red contribution activity graph" />
 
 </div>
 
-## <img src="https://img.shields.io/badge/05-GITHUB_TROPHIES-8B0000?style=flat-square" />
+## <img src="https://img.shields.io/badge/06-GITHUB_TROPHIES-8B0000?style=flat-square" />
 
 <div align="center">
 
@@ -81,7 +81,7 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 </div>
 
-## <img src="https://img.shields.io/badge/06-CONTRIBUTION_SNAKE-8B0000?style=flat-square" />
+## <img src="https://img.shields.io/badge/05-CONTRIBUTION_SNAKE-8B0000?style=flat-square" />
 
 <div align="center">
 
