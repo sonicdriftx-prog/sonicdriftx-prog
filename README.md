@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:120000,25:650000,55:C00000,80:FF2020,100:3A0000&text=SONIC%20DRIFT%20X&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=AI%20DEVELOPER%20%7C%20AUTOMATION%20ENGINEER%20%7C%20BOT%20ARCHITECT&descAlignY=60&descSize=14&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,20:180000,45:650010,70:C00020,100:050505&text=SONIC%20DRIFT%20X&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=AI%20DEVELOPER%20%7C%20AUTOMATION%20ENGINEER%20%7C%20BOT%20ARCHITECT&descAlignY=60&descSize=14&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=700&color=FF3030&center=true&vCenter=true&width=760&lines=BUILDING+INTELLIGENT+SYSTEMS;AUTOMATING+THE+IMPOSSIBLE;PYTHON+%7C+MONGODB+%7C+TELEGRAM+API;WELCOME+TO+MY+RED+ZONE" alt="Typing SVG" />
 
@@ -32,12 +32,12 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FF3030)](https://www.python.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=FF3030)](https://www.mongodb.com/)
-[![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF3030)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FF3030)](https://github.com/)
-[![Telegram](https://img.shields.io/badge/Telegram_API-111111?style=for-the-badge&logo=telegram&logoColor=FF3030)](https://core.telegram.org/bots/api)
-[![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FF3030)](https://www.linux.org/)
+[![Python](https://img.shields.io/badge/Python-080000?style=for-the-badge&logo=python&logoColor=FF3030)](https://www.python.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-080000?style=for-the-badge&logo=mongodb&logoColor=FF3030)](https://www.mongodb.com/)
+[![Git](https://img.shields.io/badge/Git-080000?style=for-the-badge&logo=git&logoColor=FF3030)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-080000?style=for-the-badge&logo=github&logoColor=FF3030)](https://github.com/)
+[![Telegram](https://img.shields.io/badge/Telegram_API-080000?style=for-the-badge&logo=telegram&logoColor=FF3030)](https://core.telegram.org/bots/api)
+[![Linux](https://img.shields.io/badge/Linux-080000?style=for-the-badge&logo=linux&logoColor=FF3030)](https://www.linux.org/)
 
 </div>
 
@@ -45,16 +45,18 @@ I'm **SONIC DRIFT X**, an AI and automation developer focused on creating useful
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sonicdriftx-prog&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=120000&title_color=FF3030&icon_color=FF3030&text_color=FFE5E5&ring_color=FF2020" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonicdriftx-prog&layout=compact&langs_count=8&hide_border=true&bg_color=120000&title_color=FF3030&text_color=FFE5E5" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=sonicdriftx-prog&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080000&title_color=FF3030&icon_color=FF3030&text_color=FFE5E5&ring_color=FF2020" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonicdriftx-prog&layout=compact&langs_count=8&hide_border=true&bg_color=080000&title_color=FF3030&text_color=FFE5E5" />
 
 <br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=sonicdriftx-prog&theme=dark&hide_border=true&background=120000&ring=FF3030&fire=FF2020&currStreakLabel=FF3030&sideLabels=FF7777&dates=E6BABA" />
+<img width="72%" src="https://streak-stats.demolab.com?user=sonicdriftx-prog&theme=dark&hide_border=true&background=080000&ring=FF3030&fire=FF2020&currStreakLabel=FF3030&sideLabels=FF7777&dates=E6BABA" />
 
 <br/>
 
-## <img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-8B0000?style=flat-square" />\n\n<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=sonicdriftx-prog&bg_color=120000&color=FF7777&line=FF3030&point=FFFFFF&area=true&hide_border=true" alt="Red contribution activity graph" />
+## <img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-8B0000?style=flat-square" />
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=sonicdriftx-prog&bg_color=080000&color=FF7777&line=FF3030&point=FFFFFF&area=true&hide_border=true" alt="Red contribution activity graph" />
 
 </div>
 
@@ -117,7 +119,7 @@ For project questions or collaboration, open a discussion or issue in a reposito
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:3A0000,45:B00000,100:120000&text=THINK%20%E2%80%A2%20BUILD%20%E2%80%A2%20AUTOMATE&fontColor=FFFFFF&fontSize=25&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:050505,40:650010,70:B00020,100:050505&text=THINK%20%E2%80%A2%20BUILD%20%E2%80%A2%20AUTOMATE&fontColor=FFFFFF&fontSize=25&animation=fadeIn" />
 
 **🔴 SONIC DRIFT X**
 
